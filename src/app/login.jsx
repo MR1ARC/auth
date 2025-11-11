@@ -92,7 +92,7 @@ export default function PhoneSignIn() {
               type="tel"
               value={phoneNumber}
               onChange={(e) => setPhoneNumber(e.target.value)}
-              placeholder="+1 650-555-1234"
+              placeholder="+91 1234567890"
               required
             />
           </label>
